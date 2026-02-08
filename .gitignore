@@ -12,7 +12,6 @@ __pycache__/
 
 # Output Images
 output_*.jpg
-benchmark_final.png
 
 # System
 thumbs.db
