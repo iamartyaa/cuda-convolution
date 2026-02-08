@@ -73,5 +73,5 @@ python visualize_video.py
 ---
 
 ### Author
-**iamartyaa**
+**Amartya Yadav**
 *GPU & High-Performance Computing Enthusiast*
